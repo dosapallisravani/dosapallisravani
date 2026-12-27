@@ -172,26 +172,3 @@ responsive web design.
 <br>
 <br>
 
-<h2 align="center">✦ GITHUB ANALYTICS ✦</h2>
-
-<p align="center">
-  <i>My coding activity and development journey.</i>
-</p>
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=dosapallisravani&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C69B78&text_color=F2E4D8&icon_color=D8A77B&rank_icon=github"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dosapallisravani&layout=compact&hide_border=true&bg_color=0D1117&title_color=C69B78&text_color=F2E4D8"/>
-
-</div>
-
-<br>
-
-<div align="center">
-
-<img width="85%" src="https://streak-stats.demolab.com?user=dosapallisravani&theme=dark&hide_border=true&background=0D1117&ring=C69B78&fire=D8A77B&currStreakLabel=C69B78&sideLabels=F2E4D8&dates=AAAAAA"/>
-
-</div>
-
-<br>
