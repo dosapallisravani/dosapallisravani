@@ -172,3 +172,32 @@ responsive web design.
 <br>
 <br>
 
+<br>
+
+<h2 align="center">✦ LET'S CONNECT ✦</h2>
+
+<p align="center">
+  <i>Have an idea? Let's create something meaningful together.</i>
+</p>
+
+<p align="center">
+
+<a href="https://www.linkedin.com/in/sravani-dosapalli-619969385/">
+<img src="https://img.shields.io/badge/LinkedIn-49352F?style=for-the-badge&logo=linkedin&logoColor=E8C6A8"/>
+</a>
+
+<a href="mailto:sravanidosapalli@gmail.com">
+<img src="https://img.shields.io/badge/Email-49352F?style=for-the-badge&logo=gmail&logoColor=E8C6A8"/>
+</a>
+
+<a href="https://dosapallisravani.github.io/">
+<img src="https://img.shields.io/badge/Portfolio-49352F?style=for-the-badge&logo=googlechrome&logoColor=E8C6A8"/>
+</a>
+
+<a href="https://github.com/dosapallisravani">
+<img src="https://img.shields.io/badge/GitHub-49352F?style=for-the-badge&logo=github&logoColor=E8C6A8"/>
+</a>
+
+</p>
+
+<br>
