@@ -38,12 +38,6 @@ I enjoy exploring web technologies, designing user-friendly interfaces and build
 </table>
 <br>
 
-<h2 align="center">✦ MY TECH STACK ✦</h2>
-
-<p align="center">
-  <i>Technologies behind my creativity</i>
-</p>
-<br>
 
 <p align="center">
   <img src="./skills-rose-gold.png" width="100%" alt="Rose Gold 3D Tech Stack"/>
@@ -52,13 +46,10 @@ I enjoy exploring web technologies, designing user-friendly interfaces and build
 <br>
 
 
-<p align="center">
-  <sub>✧ LEARN &nbsp; • &nbsp; BUILD &nbsp; • &nbsp; CREATE &nbsp; • &nbsp; EVOLVE ✧</sub>
-</p>
 
 
-<br>
-<br>
+
+
 
 <h2 align="center">✦ FEATURED PROJECTS ✦</h2>
 
