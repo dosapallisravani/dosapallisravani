@@ -135,3 +135,86 @@ Grow as a Developer
 </p>
 
 <br>
+<br>
+
+<h2 align="center">✦ FEATURED PROJECTS ✦</h2>
+
+<p align="center">
+  <i>A collection of ideas transformed into digital experiences.</i>
+</p>
+
+<table align="center">
+<tr>
+<td width="50%" align="center">
+
+<h3>🎵 EVENTORA</h3>
+
+<img src="https://img.shields.io/badge/3D_CONCERT_EXPERIENCE-49352F?style=for-the-badge&logoColor=white"/>
+
+<p>
+An interactive concert booking experience
+with event discovery and ticket booking.
+</p>
+
+<a href="https://github.com/dosapallisravani/OIBSIP">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-C69B78?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+
+<td width="50%" align="center">
+
+<h3>🌐 WEB DEVELOPMENT</h3>
+
+<img src="https://img.shields.io/badge/FRONTEND_PROJECTS-49352F?style=for-the-badge"/>
+
+<p>
+Creative web interfaces and responsive
+design projects developed during internships.
+</p>
+
+<a href="https://github.com/dosapallisravani/CONFINZY-INTERNSHIP">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-C69B78?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" align="center">
+
+<h3>✨ OASIS INFOBYTE</h3>
+
+<img src="https://img.shields.io/badge/WEB_DEVELOPMENT-49352F?style=for-the-badge"/>
+
+<p>
+Landing pages, portfolio website and
+JavaScript-based web applications.
+</p>
+
+<a href="https://github.com/dosapallisravani/OIBSIP">
+<img src="https://img.shields.io/badge/VIEW_REPOSITORY-C69B78?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+
+<td width="50%" align="center">
+
+<h3>🚀 SYSSLAN TECHNOLOGIES</h3>
+
+<img src="https://img.shields.io/badge/FRONTEND_DEVELOPMENT-49352F?style=for-the-badge"/>
+
+<p>
+Frontend development practice and
+responsive web design.
+</p>
+
+<a href="https://github.com/dosapallisravani/Sysslanintership">
+<img src="https://img.shields.io/badge/VIEW_REPOSITORY-C69B78?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+</tr>
+</table>
+
+<br>
