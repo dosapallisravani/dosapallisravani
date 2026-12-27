@@ -33,14 +33,6 @@ I enjoy exploring web technologies, designing user-friendly interfaces and build
 
 </td>
 
-<td width="42%" align="center" valign="middle">
-
-<img src="https://skillicons.dev/icons?i=html,css,js,java&theme=dark" width="190"/>
-
-<br><br>
-
-<b>CODE · DESIGN · INNOVATION</b>
-
 </td>
 </tr>
 </table>
