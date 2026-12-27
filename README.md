@@ -85,54 +85,6 @@ I enjoy exploring web technologies, designing user-friendly interfaces and build
   <sub>✧ LEARN &nbsp; • &nbsp; BUILD &nbsp; • &nbsp; CREATE &nbsp; • &nbsp; EVOLVE ✧</sub>
 </p>
 
-<br>
-<br>
-
-<h2 align="center">✦ MY JOURNEY ✦</h2>
-
-<p align="center">
-  <i>Every step is a new beginning.</i>
-</p>
-
-<table align="center">
-<tr>
-<td align="center" width="25%">
-<h2>🎓</h2>
-<b>EDUCATION</b><br><br>
-B.Tech<br>
-Computer Science<br>
-<sub>3rd Year</sub>
-</td>
-
-<td align="center" width="25%">
-<h2>💼</h2>
-<b>INTERNSHIPS</b><br><br>
-Oasis Infobyte<br>
-Confizny<br>
-Sysslan Technologies
-</td>
-
-<td align="center" width="25%">
-<h2>💻</h2>
-<b>PROJECTS</b><br><br>
-Eventora<br>
-Web Applications<br>
-Frontend Designs
-</td>
-
-<td align="center" width="25%">
-<h2>🚀</h2>
-<b>FUTURE GOALS</b><br><br>
-Explore Technology<br>
-Build Creative Products<br>
-Grow as a Developer
-</td>
-</tr>
-</table>
-
-<p align="center">
-  ✧━━━━━━━━━━━━━━━━━━━━━━━━━━━━✧
-</p>
 
 <br>
 <br>
