@@ -43,43 +43,14 @@ I enjoy exploring web technologies, designing user-friendly interfaces and build
 <p align="center">
   <i>Technologies behind my creativity</i>
 </p>
+<br>
 
-<table align="center">
-<tr>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=c" height="42"><br>
-<b>C</b>
-</td>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=cpp" height="42"><br>
-<b>C++</b>
-</td>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=java" height="42"><br>
-<b>Java</b>
-</td>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=html" height="42"><br>
-<b>HTML5</b>
-</td>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=css" height="42"><br>
-<b>CSS3</b>
-</td>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=js" height="42"><br>
-<b>JavaScript</b>
-</td>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=mysql" height="42"><br>
-<b>SQL</b>
-</td>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=git" height="42"><br>
-<b>Git</b>
-</td>
-</tr>
-</table>
+<p align="center">
+  <img src="./skills-rose-gold.png" width="100%" alt="Rose Gold 3D Tech Stack"/>
+</p>
+
+<br>
+
 
 <p align="center">
   <sub>✧ LEARN &nbsp; • &nbsp; BUILD &nbsp; • &nbsp; CREATE &nbsp; • &nbsp; EVOLVE ✧</sub>
