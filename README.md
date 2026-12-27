@@ -44,38 +44,53 @@ I enjoy exploring web technologies, designing user-friendly interfaces and build
 </td>
 </tr>
 </table>
-
-<br>
 <br>
 
-<h2 align="center">✦ TECHNICAL ARSENAL ✦</h2>
+<h2 align="center">✦ MY TECH STACK ✦</h2>
 
 <p align="center">
-  <i>Tools I use to turn ideas into digital experiences.</i>
+  <i>Technologies behind my creativity</i>
 </p>
 
-<div align="center">
-
-<img src="https://img.shields.io/badge/C-30251F?style=for-the-badge&logo=c&logoColor=EAC9A8"/>
-<img src="https://img.shields.io/badge/C++-30251F?style=for-the-badge&logo=cplusplus&logoColor=EAC9A8"/>
-<img src="https://img.shields.io/badge/Java-30251F?style=for-the-badge&logo=openjdk&logoColor=EAC9A8"/>
-
-<br>
-
-<img src="https://img.shields.io/badge/HTML5-30251F?style=for-the-badge&logo=html5&logoColor=EAC9A8"/>
-<img src="https://img.shields.io/badge/CSS3-30251F?style=for-the-badge&logo=css3&logoColor=EAC9A8"/>
-<img src="https://img.shields.io/badge/JavaScript-30251F?style=for-the-badge&logo=javascript&logoColor=EAC9A8"/>
-
-<br>
-
-<img src="https://img.shields.io/badge/Bootstrap-30251F?style=for-the-badge&logo=bootstrap&logoColor=EAC9A8"/>
-<img src="https://img.shields.io/badge/SQL-30251F?style=for-the-badge&logo=mysql&logoColor=EAC9A8"/>
-<img src="https://img.shields.io/badge/Git-30251F?style=for-the-badge&logo=git&logoColor=EAC9A8"/>
-
-</div>
-
-<br>
+<table align="center">
+<tr>
+<td align="center">
+<img src="https://skillicons.dev/icons?i=c" height="42"><br>
+<b>C</b>
+</td>
+<td align="center">
+<img src="https://skillicons.dev/icons?i=cpp" height="42"><br>
+<b>C++</b>
+</td>
+<td align="center">
+<img src="https://skillicons.dev/icons?i=java" height="42"><br>
+<b>Java</b>
+</td>
+<td align="center">
+<img src="https://skillicons.dev/icons?i=html" height="42"><br>
+<b>HTML5</b>
+</td>
+<td align="center">
+<img src="https://skillicons.dev/icons?i=css" height="42"><br>
+<b>CSS3</b>
+</td>
+<td align="center">
+<img src="https://skillicons.dev/icons?i=js" height="42"><br>
+<b>JavaScript</b>
+</td>
+<td align="center">
+<img src="https://skillicons.dev/icons?i=mysql" height="42"><br>
+<b>SQL</b>
+</td>
+<td align="center">
+<img src="https://skillicons.dev/icons?i=git" height="42"><br>
+<b>Git</b>
+</td>
+</tr>
+</table>
 
 <p align="center">
-  <i>✧ Learn • Create • Experiment • Evolve ✧</i>
+  <sub>✧ LEARN &nbsp; • &nbsp; BUILD &nbsp; • &nbsp; CREATE &nbsp; • &nbsp; EVOLVE ✧</sub>
 </p>
+
+<br>
