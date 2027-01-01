@@ -167,7 +167,6 @@ responsive web design.
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,40:49352F,100:C69B78&height=150&section=footer&animation=fadeIn"/>
 
 <h2>✧ Thank You for Visiting ✧</h2>
 
