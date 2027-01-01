@@ -1,37 +1,34 @@
 <svg xmlns="http://www.w3.org/2000/svg"
-width="1200" height="700" viewBox="0 0 1200 700">
+     width="1200" height="760"
+     viewBox="0 0 1200 760">
 
 <defs>
 
-  <!-- Background -->
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stop-color="#030303"/>
-    <stop offset=".5" stop-color="#160D0C"/>
-    <stop offset="1" stop-color="#030303"/>
+  <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#050304"/>
+    <stop offset="50%" stop-color="#1D1010"/>
+    <stop offset="100%" stop-color="#050304"/>
   </linearGradient>
 
-  <!-- Rose gold -->
-  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stop-color="#8C5140"/>
-    <stop offset=".35" stop-color="#F8C9A6"/>
-    <stop offset=".65" stop-color="#D99876"/>
-    <stop offset="1" stop-color="#FFE1C7"/>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#8C5140"/>
+    <stop offset="45%" stop-color="#FFD4B2"/>
+    <stop offset="100%" stop-color="#A76550"/>
   </linearGradient>
 
-  <linearGradient id="book" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0" stop-color="#744637"/>
-    <stop offset=".5" stop-color="#291A18"/>
-    <stop offset="1" stop-color="#0D0909"/>
+  <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#F9C7A5" stop-opacity=".35"/>
+    <stop offset="50%" stop-color="#7C493D" stop-opacity=".12"/>
+    <stop offset="100%" stop-color="#E7A17D" stop-opacity=".3"/>
   </linearGradient>
 
-  <radialGradient id="crystal">
-    <stop offset="0" stop-color="#FFE5D0" stop-opacity=".5"/>
-    <stop offset=".65" stop-color="#C88769" stop-opacity=".25"/>
-    <stop offset="1" stop-color="#7D493B" stop-opacity=".1"/>
+  <radialGradient id="orb">
+    <stop offset="0%" stop-color="#F9C9A9" stop-opacity=".35"/>
+    <stop offset="65%" stop-color="#A96D56" stop-opacity=".18"/>
+    <stop offset="100%" stop-color="#F5B995" stop-opacity=".65"/>
   </radialGradient>
 
-  <!-- Glow -->
-  <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+  <filter id="glow">
     <feGaussianBlur stdDeviation="5" result="blur"/>
     <feMerge>
       <feMergeNode in="blur"/>
@@ -40,222 +37,279 @@ width="1200" height="700" viewBox="0 0 1200 700">
   </filter>
 
   <filter id="soft">
-    <feGaussianBlur stdDeviation="18"/>
+    <feGaussianBlur stdDeviation="15"/>
   </filter>
-
-  <!-- Butterfly -->
-  <g id="butterfly" fill="url(#gold)" stroke="#FFE0C6" stroke-width="1.5">
-    <path d="M0 0 C-45 -65 -75 -35 -50 5 C-35 25 -15 18 0 5Z"/>
-    <path d="M0 0 C45 -65 75 -35 50 5 C35 25 15 18 0 5Z"/>
-    <path d="M0 4 C-30 15 -35 55 -8 38Z"/>
-    <path d="M0 4 C30 15 35 55 8 38Z"/>
-    <path d="M0 -5 Q-8 -35 -28 -42 M0 -5 Q8 -35 28 -42"
-    fill="none"/>
-    <ellipse cx="0" cy="10" rx="3" ry="23" fill="#FFE2CB"/>
-  </g>
-
-  <!-- Sparkle -->
-  <g id="spark" fill="#FFD5B5" filter="url(#glow)">
-    <path d="M0 -14 L4 -4 L14 0 L4 4 L0 14 L-4 4 L-14 0 L-4 -4Z"/>
-  </g>
 
 </defs>
 
-<!-- Main background -->
-<rect width="1200" height="700" rx="25" fill="url(#bg)"/>
+<!-- BACKGROUND -->
 
-<!-- Ambient light -->
-<ellipse cx="900" cy="370" rx="260" ry="220"
-fill="#B66D50" opacity=".10" filter="url(#soft)"/>
+<rect width="1200" height="760" rx="35"
+      fill="url(#background)"/>
 
-<!-- Outer frame -->
-<rect x="15" y="15" width="1170" height="670"
-rx="30" fill="none" stroke="url(#gold)" stroke-width="2.5"/>
+<rect x="14" y="14" width="1172" height="732"
+      rx="30" fill="none"
+      stroke="url(#gold)" stroke-width="3"
+      filter="url(#glow)"/>
 
-<rect x="27" y="27" width="1146" height="646"
-rx="25" fill="none" stroke="#C58C73"
-stroke-opacity=".3"/>
+<rect x="27" y="27" width="1146" height="706"
+      rx="25" fill="none"
+      stroke="#A66B56" stroke-opacity=".35"/>
 
-<!-- Decorative curves -->
-<path d="M25 200 C180 90 300 100 430 155"
-fill="none" stroke="url(#gold)" stroke-width="2"/>
+<!-- BACKGROUND LIGHT -->
 
-<path d="M770 155 C930 85 1050 100 1175 205"
-fill="none" stroke="url(#gold)" stroke-width="2"/>
+<ellipse cx="850" cy="370" rx="270" ry="260"
+         fill="#B36B50" opacity=".10"
+         filter="url(#soft)"/>
 
-<!-- Butterflies -->
-<use href="#butterfly" transform="translate(125 150) rotate(-15) scale(1.1)"/>
-<use href="#butterfly" transform="translate(1065 145) rotate(15) scale(1.2)"/>
+<!-- TOP DECORATIVE LINE -->
 
-<!-- Sparkles -->
-<use href="#spark" transform="translate(390 155) scale(1.2)"/>
-<use href="#spark" transform="translate(815 155) scale(1.2)"/>
-<use href="#spark" transform="translate(1100 285) scale(.6)"/>
-<use href="#spark" transform="translate(75 420) scale(.6)"/>
-<use href="#spark" transform="translate(1080 540) scale(.8)"/>
+<path d="M65 165 Q300 55 600 135 Q900 55 1135 165"
+      fill="none" stroke="url(#gold)"
+      stroke-width="2" filter="url(#glow)"/>
 
-<!-- Heading -->
-<text x="600" y="155"
-text-anchor="middle"
-font-family="cursive"
-font-style="italic"
-font-size="75"
-fill="url(#gold)"
-letter-spacing="3">
-ABOUT ME
-</text>
+<!-- BUTTERFLY LEFT -->
 
-<!-- Heading underline -->
-<path d="M420 180 Q600 205 780 180"
-fill="none" stroke="url(#gold)" stroke-width="2"/>
+<g transform="translate(135 125)" fill="url(#gold)"
+   stroke="#FFD8BC" stroke-width="2"
+   filter="url(#glow)">
 
-<!-- Main text -->
-<text x="75" y="290"
-font-family="Georgia,serif"
-font-size="48"
-font-weight="bold"
-fill="#FFF0E5">
-Hello! I'm Sravani Dosapalli ♡
-</text>
+  <path d="M0 0 C-65 -100 -105 -35 -45 25
+           C-20 45 -8 25 0 0Z"/>
 
-<path d="M85 315 H530"
-stroke="url(#gold)" stroke-width="2"/>
+  <path d="M0 0 C60 -100 105 -35 45 25
+           C20 45 8 25 0 0Z"/>
 
-<text x="90" y="385"
-font-family="Georgia,serif"
-font-size="30"
-fill="#F6E4D9">
-A Computer Science student and aspiring
-</text>
+  <path d="M0 0 C-55 35 -55 90 -15 65
+           C-3 50 0 25 0 0Z"/>
 
-<text x="90" y="430"
-font-family="Georgia,serif"
-font-size="30"
-fill="#E8AD87"
-font-weight="bold">
-Web Developer
-</text>
+  <path d="M0 0 C55 35 55 90 15 65
+           C3 50 0 25 0 0Z"/>
 
-<text x="90" y="475"
-font-family="Georgia,serif"
-font-size="28"
-fill="#F6E4D9">
-passionate about creating beautiful
-</text>
-
-<text x="90" y="515"
-font-family="Georgia,serif"
-font-size="28"
-fill="#F6E4D9">
-and meaningful digital experiences.
-</text>
-
-<!-- Three feature boxes -->
-<g stroke="url(#gold)" stroke-width="2"
-fill="#211311" fill-opacity=".65">
-
-<rect x="65" y="555" width="310" height="65" rx="18"/>
-<rect x="385" y="555" width="310" height="65" rx="18"/>
-<rect x="705" y="555" width="310" height="65" rx="18"/>
+  <path d="M0 -8 L0 65" stroke="#FFE2CE"
+        stroke-width="4" fill="none"/>
 
 </g>
 
-<g fill="#FFE0C8" font-family="Georgia,serif" font-size="20">
-<text x="220" y="595" text-anchor="middle">⌘ Exploring Technologies</text>
-<text x="540" y="595" text-anchor="middle">✧ Designing Interfaces</text>
-<text x="860" y="595" text-anchor="middle">✦ Creative Projects</text>
+<!-- BUTTERFLY RIGHT -->
+
+<g transform="translate(1050 125) scale(.85)"
+   fill="url(#gold)" stroke="#FFD8BC"
+   stroke-width="2" filter="url(#glow)">
+
+  <path d="M0 0 C-65 -100 -105 -35 -45 25
+           C-20 45 -8 25 0 0Z"/>
+
+  <path d="M0 0 C60 -100 105 -35 45 25
+           C20 45 8 25 0 0Z"/>
+
+  <path d="M0 0 C-55 35 -55 90 -15 65
+           C-3 50 0 25 0 0Z"/>
+
+  <path d="M0 0 C55 35 55 90 15 65
+           C3 50 0 25 0 0Z"/>
+
+  <path d="M0 -8 L0 65" stroke="#FFE2CE"
+        stroke-width="4" fill="none"/>
+
 </g>
 
-<!-- Crystal glow -->
-<circle cx="960" cy="345" r="115"
-fill="#D99A78" opacity=".12" filter="url(#soft)"/>
+<!-- TITLE -->
 
-<!-- Coding crystal -->
-<circle cx="960" cy="320" r="105"
-fill="url(#crystal)" stroke="url(#gold)"
-stroke-width="4"/>
-
-<circle cx="960" cy="320" r="94"
-fill="none" stroke="#F6C9AB"
-stroke-opacity=".5" stroke-width="2"/>
-
-<text x="960" y="340"
-text-anchor="middle"
-font-family="monospace"
-font-size="55"
-font-weight="bold"
-fill="#FFE0C8"
-filter="url(#glow)">
-&lt;/&gt;
+<text x="600" y="115"
+      text-anchor="middle"
+      font-family="cursive"
+      font-size="76"
+      font-style="italic"
+      fill="#F5C3A5"
+      filter="url(#glow)">
+  About Me
 </text>
 
-<!-- Crystal orbit -->
-<ellipse cx="960" cy="320" rx="165" ry="43"
-transform="rotate(-18 960 320)"
-fill="none" stroke="url(#gold)"
-stroke-width="3"/>
-
-<!-- Books -->
-<g stroke="#DCA78B" stroke-width="2">
-
-<path d="M820 445 Q960 425 1090 445 L1080 485 Q950 470 825 485Z"
-fill="url(#book)"/>
-
-<path d="M805 495 Q960 475 1100 495 L1085 535 Q950 520 815 535Z"
-fill="url(#book)"/>
-
-<path d="M820 545 Q960 525 1090 545 L1075 575 Q950 565 830 575Z"
-fill="url(#book)"/>
-
-</g>
-
-<g fill="#F4C8AA"
-font-family="Georgia,serif"
-font-size="24"
-text-anchor="middle">
-
-<text x="960" y="470">CODE</text>
-<text x="960" y="520">DESIGN</text>
-<text x="960" y="560">DREAM</text>
-
-</g>
-
-<!-- Bottom decoration -->
-<path d="M180 645 H390 M810 645 H1020"
-stroke="url(#gold)" stroke-width="2"/>
-
-<text x="600" y="655"
-text-anchor="middle"
-font-family="Georgia,serif"
-font-size="30"
-letter-spacing="7"
-fill="#F5C29F">
-LEARN • CREATE • GROW
+<text x="600" y="165"
+      text-anchor="middle"
+      font-family="Georgia"
+      font-size="20"
+      letter-spacing="7"
+      fill="#D9A88F">
+  ✦ GET TO KNOW ME ✦
 </text>
 
-<!-- Decorative flowers -->
-<g transform="translate(75 620)" fill="#E7B18F"
-stroke="#F8D3B9" stroke-width="1">
+<!-- NAME -->
 
-<ellipse cx="0" cy="-22" rx="12" ry="27"/>
-<ellipse cx="22" cy="-5" rx="12" ry="27" transform="rotate(65 22 -5)"/>
-<ellipse cx="-22" cy="-5" rx="12" ry="27" transform="rotate(-65 -22 -5)"/>
-<ellipse cx="14" cy="18" rx="12" ry="27" transform="rotate(130 14 18)"/>
-<ellipse cx="-14" cy="18" rx="12" ry="27" transform="rotate(-130 -14 18)"/>
-<circle cx="0" cy="0" r="9" fill="#F9D9B7"/>
+<text x="85" y="290"
+      font-family="Georgia"
+      font-size="43"
+      font-weight="bold"
+      fill="#FFF0E7">
+  Hello! I'm Sravani
+</text>
+
+<text x="85" y="345"
+      font-family="Georgia"
+      font-size="43"
+      font-weight="bold"
+      fill="#FFF0E7">
+  Dosapalli ♡
+</text>
+
+<path d="M90 370 H620"
+      stroke="url(#gold)"
+      stroke-width="2"
+      filter="url(#glow)"/>
+
+<!-- DESCRIPTION -->
+
+<text x="100" y="435"
+      font-family="Georgia"
+      font-size="27"
+      fill="#F2DCD0">
+  A Computer Science student and aspiring
+</text>
+
+<text x="100" y="478"
+      font-family="Georgia"
+      font-size="27"
+      fill="#F2DCD0">
+  Web Developer passionate about creating
+</text>
+
+<text x="100" y="521"
+      font-family="Georgia"
+      font-size="27"
+      fill="#F2DCD0">
+  beautiful digital experiences.
+</text>
+
+<!-- THREE FEATURES -->
+
+<g font-family="Georgia" font-size="19"
+   fill="#FFE0C9">
+
+  <rect x="75" y="575" width="310" height="65"
+        rx="22" fill="url(#glass)"
+        stroke="#C58A70" stroke-width="2"/>
+
+  <text x="230" y="615" text-anchor="middle">
+    ✧ Exploring Technologies
+  </text>
+
+  <rect x="400" y="575" width="310" height="65"
+        rx="22" fill="url(#glass)"
+        stroke="#C58A70" stroke-width="2"/>
+
+  <text x="555" y="615" text-anchor="middle">
+    ✧ Designing Interfaces
+  </text>
 
 </g>
 
-<g transform="translate(1120 620)" fill="#E7B18F"
-stroke="#F8D3B9" stroke-width="1">
+<!-- CODE ORB -->
 
-<ellipse cx="0" cy="-22" rx="12" ry="27"/>
-<ellipse cx="22" cy="-5" rx="12" ry="27" transform="rotate(65 22 -5)"/>
-<ellipse cx="-22" cy="-5" rx="12" ry="27" transform="rotate(-65 -22 -5)"/>
-<ellipse cx="14" cy="18" rx="12" ry="27" transform="rotate(130 14 18)"/>
-<ellipse cx="-14" cy="18" rx="12" ry="27" transform="rotate(-130 -14 18)"/>
-<circle cx="0" cy="0" r="9" fill="#F9D9B7"/>
+<circle cx="930" cy="365" r="130"
+        fill="#EBAF8C" opacity=".12"
+        filter="url(#soft)"/>
+
+<circle cx="930" cy="350" r="112"
+        fill="url(#orb)"
+        stroke="#FFD3B4"
+        stroke-width="4"
+        filter="url(#glow)"/>
+
+<circle cx="930" cy="350" r="98"
+        fill="none" stroke="#FFE1CD"
+        stroke-opacity=".55" stroke-width="2"/>
+
+<text x="930" y="370"
+      text-anchor="middle"
+      font-family="monospace"
+      font-size="65"
+      font-weight="bold"
+      fill="#FFD2B2"
+      filter="url(#glow)">
+  &lt;/&gt;
+</text>
+
+<!-- ORBIT -->
+
+<ellipse cx="930" cy="350" rx="190" ry="55"
+         transform="rotate(-18 930 350)"
+         fill="none" stroke="url(#gold)"
+         stroke-width="4" filter="url(#glow)"/>
+
+<!-- BOOKS -->
+
+<g filter="url(#glow)">
+
+  <rect x="770" y="480" width="315" height="58"
+        rx="9" fill="#492B25"
+        stroke="#E8B18F" stroke-width="2"/>
+
+  <rect x="785" y="540" width="315" height="58"
+        rx="9" fill="#684034"
+        stroke="#E8B18F" stroke-width="2"/>
+
+  <rect x="755" y="600" width="345" height="58"
+        rx="9" fill="#3C2521"
+        stroke="#E8B18F" stroke-width="2"/>
+
+  <text x="925" y="520"
+        text-anchor="middle"
+        font-family="Georgia"
+        font-size="30" fill="#FFD3B2">
+    CODE
+  </text>
+
+  <text x="940" y="580"
+        text-anchor="middle"
+        font-family="Georgia"
+        font-size="30" fill="#FFD3B2">
+    DESIGN
+  </text>
+
+  <text x="925" y="640"
+        text-anchor="middle"
+        font-family="Georgia"
+        font-size="30" fill="#FFD3B2">
+    DREAM
+  </text>
 
 </g>
+
+<!-- FLOWER DECORATION -->
+
+<g transform="translate(75 680)"
+   fill="#E8B18F" stroke="#FFD9BF"
+   stroke-width="2" filter="url(#glow)">
+
+  <ellipse cx="0" cy="-35" rx="18" ry="40"/>
+  <ellipse cx="35" cy="-5" rx="18" ry="40"
+           transform="rotate(70 35 -5)"/>
+  <ellipse cx="-35" cy="-5" rx="18" ry="40"
+           transform="rotate(-70 -35 -5)"/>
+  <ellipse cx="20" cy="30" rx="18" ry="40"
+           transform="rotate(140 20 30)"/>
+  <ellipse cx="-20" cy="30" rx="18" ry="40"
+           transform="rotate(-140 -20 30)"/>
+
+  <circle cx="0" cy="0" r="13" fill="#FFD9B5"/>
+
+</g>
+
+<!-- BOTTOM MESSAGE -->
+
+<path d="M180 690 Q600 750 1020 690"
+      fill="none" stroke="url(#gold)"
+      stroke-width="2" filter="url(#glow)"/>
+
+<text x="600" y="710"
+      text-anchor="middle"
+      font-family="Georgia"
+      font-size="27"
+      font-style="italic"
+      letter-spacing="5"
+      fill="#F4C4A5">
+  ✧ LEARN • CREATE • GROW ✧
+</text>
 
 </svg>
