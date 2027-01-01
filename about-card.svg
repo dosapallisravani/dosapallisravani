@@ -1,133 +1,57 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 660" width="1000" height="660">
   <defs>
-    <radialGradient id="bgGrad" cx="50%" cy="45%" r="65%">
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
       <stop offset="0%" stop-color="#22130c"/>
-      <stop offset="55%" stop-color="#110905"/>
+      <stop offset="60%" stop-color="#110905"/>
       <stop offset="100%" stop-color="#050302"/>
     </radialGradient>
-    <radialGradient id="orbGlow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#ffe8cc" stop-opacity="0.5"/>
-      <stop offset="50%" stop-color="#c97b42" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#050302" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="goldStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#ffd5b0"/>
       <stop offset="50%" stop-color="#d49363"/>
       <stop offset="100%" stop-color="#ffcca3"/>
     </linearGradient>
-    <linearGradient id="goldText" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#ffe5c4"/>
-      <stop offset="50%" stop-color="#f2b880"/>
-      <stop offset="100%" stop-color="#ffe5c4"/>
-    </linearGradient>
-    <radialGradient id="glassOrb" cx="35%" cy="30%" r="65%">
-      <stop offset="0%" stop-color="#fff4e6" stop-opacity="0.72"/>
-      <stop offset="30%" stop-color="#e39f6b" stop-opacity="0.45"/>
-      <stop offset="75%" stop-color="#5e321a" stop-opacity="0.68"/>
-      <stop offset="100%" stop-color="#ffcca3" stop-opacity="0.82"/>
+    <radialGradient id="orb" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#fff4e6" stop-opacity="0.75"/>
+      <stop offset="45%" stop-color="#e39f6b" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#5e321a" stop-opacity="0.8"/>
     </radialGradient>
-    <linearGradient id="bookPage" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#a67c52"/>
-      <stop offset="50%" stop-color="#f2d5b3"/>
-      <stop offset="100%" stop-color="#c99e73"/>
-    </linearGradient>
-    <linearGradient id="flowerPetal" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#fff5eb"/>
-      <stop offset="60%" stop-color="#f7c8a1"/>
-      <stop offset="100%" stop-color="#c47d54"/>
-    </linearGradient>
   </defs>
 
-  <rect width="1000" height="660" rx="20" fill="url(#bgGrad)"/>
-  <circle cx="805" cy="275" r="165" fill="url(#orbGlow)"/>
+  <rect width="1000" height="660" rx="20" fill="url(#bg)"/>
+  <path d="M 20,210 C 20,165 55,155 110,155 L 740,155 C 880,155 980,155 980,220 L 980,530 C 980,595 920,610 850,610 C 700,610 420,570 250,595 C 120,615 20,600 20,520 Z" fill="none" stroke="url(#gold)" stroke-width="2.2"/>
 
-  <path d="M 20,210 C 20,165 55,155 110,155 L 740,155 C 880,155 980,155 980,220 L 980,530 C 980,595 920,610 850,610 C 700,610 420,570 250,595 C 120,615 20,600 20,520 Z" fill="none" stroke="url(#goldStroke)" stroke-width="2.2" opacity="0.9"/>
-  <path d="M 110,130 C 40,140 30,90 120,95 C 180,98 220,115 270,100" fill="none" stroke="url(#goldStroke)" stroke-width="2.5"/>
-  <path d="M 700,108 C 770,95 830,85 900,110 C 950,128 970,150 975,180" fill="none" stroke="url(#goldStroke)" stroke-width="2"/>
-
-  <g transform="translate(155, 88) rotate(-18) scale(0.95)">
-    <path d="M 0,0 C -25,-35 -55,-50 -40,-60 C -25,-65 -5,-30 0,0 Z" fill="url(#flowerPetal)" opacity="0.65" stroke="#ffcca3" stroke-width="1.5"/>
-    <path d="M 0,0 C -30,-10 -55,-5 -45,10 C -35,20 -15,15 0,0 Z" fill="url(#flowerPetal)" opacity="0.55" stroke="#ffcca3" stroke-width="1.2"/>
-    <path d="M 0,0 C 20,-30 50,-55 60,-40 C 65,-25 35,-10 0,0 Z" fill="url(#flowerPetal)" opacity="0.75" stroke="#ffcca3" stroke-width="1.5"/>
-    <path d="M 0,0 C 25,-5 55,5 45,20 C 35,30 15,20 0,0 Z" fill="url(#flowerPetal)" opacity="0.6" stroke="#ffcca3" stroke-width="1.2"/>
-    <ellipse cx="0" cy="0" rx="2.5" ry="12" fill="#ffe8cc"/>
-  </g>
-
-  <g transform="translate(865, 85) rotate(22) scale(1.05)">
-    <path d="M 0,0 C -20,-35 -55,-55 -60,-40 C -65,-25 -30,-5 0,0 Z" fill="url(#flowerPetal)" opacity="0.65" stroke="#ffcca3" stroke-width="1.5"/>
-    <path d="M 0,0 C -25,-5 -50,10 -40,22 C -30,30 -12,18 0,0 Z" fill="url(#flowerPetal)" opacity="0.55" stroke="#ffcca3" stroke-width="1.2"/>
-    <path d="M 0,0 C 20,-35 55,-55 65,-38 C 70,-22 35,-8 0,0 Z" fill="url(#flowerPetal)" opacity="0.75" stroke="#ffcca3" stroke-width="1.5"/>
-    <path d="M 0,0 C 30,-5 55,10 42,24 C 30,32 15,20 0,0 Z" fill="url(#flowerPetal)" opacity="0.6" stroke="#ffcca3" stroke-width="1.2"/>
-    <ellipse cx="0" cy="0" rx="2.5" ry="12" fill="#ffe8cc"/>
-  </g>
-
-  <text x="485" y="122" text-anchor="middle" font-size="78" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="700" fill="url(#goldText)" letter-spacing="3">ABOUT ME</text>
-  <path d="M 297,90 Q 298.5,100.5 309,102 Q 298.5,103.5 297,114 Q 295.5,103.5 285,102 Q 295.5,100.5 297,90 Z" fill="#ffe8cc"/>
-  <path d="M 673,90 Q 674.5,100.5 685,102 Q 674.5,103.5 673,114 Q 671.5,103.5 661,102 Q 671.5,100.5 673,90 Z" fill="#ffe8cc"/>
-
-  <text x="68" y="238" font-size="44" font-family="Georgia, 'Times New Roman', serif" font-weight="700" fill="#fdf2e3">Hello! I'm Sravani Dosapalli</text>
-  <path d="M 595,216 C 595,206 582,202 580,213 C 578,223 590,234 596,242 C 602,234 614,220 611,210 C 608,200 595,205 595,216 Z" fill="none" stroke="#f7d5b0" stroke-width="2.2"/>
-
-  <line x1="160" y1="262" x2="365" y2="262" stroke="#d49363" stroke-width="1" opacity="0.7"/>
-  <circle cx="380" cy="262" r="3.5" fill="#ffe8cc"/>
-  <line x1="395" y1="262" x2="545" y2="262" stroke="#d49363" stroke-width="1" opacity="0.7"/>
-
-  <text x="330" y="315" text-anchor="middle" font-size="27" font-family="Georgia, 'Times New Roman', serif" fill="#f5e6d3">A <tspan font-weight="700" fill="#f7c58b">Computer Science</tspan> student and aspiring</text>
-  <text x="330" y="352" text-anchor="middle" font-size="27" font-family="Georgia, 'Times New Roman', serif" fill="#f5e6d3"><tspan font-weight="700" fill="#f7c58b">Web Developer</tspan> passionate about creating</text>
-  <text x="330" y="389" text-anchor="middle" font-size="27" font-family="Georgia, 'Times New Roman', serif" fill="#f5e6d3">beautiful and meaningful digital experiences.</text>
+  <text x="485" y="122" text-anchor="middle" font-size="78" font-family="Georgia, serif" font-style="italic" font-weight="700" fill="url(#gold)" letter-spacing="3">ABOUT ME</text>
+  <text x="68" y="238" font-size="44" font-family="Georgia, serif" font-weight="700" fill="#fdf2e3">Hello! I'm Sravani Dosapalli</text>
+  <text x="330" y="315" text-anchor="middle" font-size="27" font-family="Georgia, serif" fill="#f5e6d3">A <tspan font-weight="700" fill="#f7c58b">Computer Science</tspan> student and aspiring</text>
+  <text x="330" y="352" text-anchor="middle" font-size="27" font-family="Georgia, serif" fill="#f5e6d3"><tspan font-weight="700" fill="#f7c58b">Web Developer</tspan> passionate about creating</text>
+  <text x="330" y="389" text-anchor="middle" font-size="27" font-family="Georgia, serif" fill="#f5e6d3">beautiful and meaningful digital experiences.</text>
 
   <g transform="translate(38, 420)">
-    <rect x="0" y="0" width="224" height="58" rx="28" fill="#1b0f09" fill-opacity="0.82" stroke="url(#goldStroke)" stroke-width="1.8"/>
+    <rect x="0" y="0" width="224" height="58" rx="28" fill="#1b0f09" stroke="url(#gold)" stroke-width="1.8"/>
     <text x="112" y="35" text-anchor="middle" font-size="15.5" font-family="Arial, sans-serif" font-weight="600" fill="#fcead2">&lt;/&gt; Exploring Technologies</text>
-    <rect x="234" y="0" width="224" height="58" rx="28" fill="#1b0f09" fill-opacity="0.82" stroke="url(#goldStroke)" stroke-width="1.5"/>
+    <rect x="234" y="0" width="224" height="58" rx="28" fill="#1b0f09" stroke="url(#gold)" stroke-width="1.5"/>
     <text x="346" y="35" text-anchor="middle" font-size="15.5" font-family="Arial, sans-serif" font-weight="600" fill="#fcead2">Designing Interfaces</text>
-    <rect x="468" y="0" width="224" height="58" rx="28" fill="#1b0f09" fill-opacity="0.82" stroke="url(#goldStroke)" stroke-width="1.8"/>
+    <rect x="468" y="0" width="224" height="58" rx="28" fill="#1b0f09" stroke="url(#gold)" stroke-width="1.8"/>
     <text x="580" y="35" text-anchor="middle" font-size="15.5" font-family="Arial, sans-serif" font-weight="600" fill="#fcead2">Building Creative Projects</text>
   </g>
 
-  <g transform="translate(650, 325)">
-    <path d="M 10,130 C 15,80 12,35 20,0" fill="none" stroke="#d4a373" stroke-width="2"/>
-    <circle cx="20" cy="0" r="10" fill="url(#flowerPetal)"/>
-    <circle cx="20" cy="0" r="4" fill="#5e321a"/>
-  </g>
-
-  <g transform="translate(708, 322)">
-    <g transform="translate(0, 76)">
-      <path d="M 0,10 L 140,35 L 250,5 L 110,-15 Z" fill="#2b170e" stroke="#a67c52" stroke-width="1"/>
-      <path d="M 0,10 L 0,48 L 140,72 L 140,35 Z" fill="#1a0e08" stroke="#d49363" stroke-width="1"/>
-      <path d="M 140,35 L 250,5 L 250,40 L 140,72 Z" fill="url(#bookPage)"/>
-      <text x="48" y="45" font-size="19" font-family="Georgia, serif" font-weight="700" fill="#fae3c6" transform="skewY(10)">DREAM</text>
-    </g>
-    <g transform="translate(15, 38)">
-      <path d="M 0,10 L 135,34 L 245,4 L 110,-16 Z" fill="#2b170e" stroke="#a67c52" stroke-width="1"/>
-      <path d="M 0,10 L 0,46 L 135,70 L 135,34 Z" fill="#1a0e08" stroke="#d49363" stroke-width="1"/>
-      <path d="M 135,34 L 245,4 L 245,38 L 135,70 Z" fill="url(#bookPage)"/>
-      <text x="42" y="44" font-size="19" font-family="Georgia, serif" font-weight="700" fill="#fae3c6" transform="skewY(10)">DESIGN</text>
-    </g>
-    <g transform="translate(22, 0)">
-      <path d="M 0,10 L 130,32 L 235,2 L 105,-18 Z" fill="#331c11" stroke="#d49363" stroke-width="1.2"/>
-      <path d="M 0,10 L 0,45 L 130,68 L 130,32 Z" fill="#1f110a" stroke="#d49363" stroke-width="1.2"/>
-      <path d="M 130,32 L 235,2 L 235,36 L 130,68 Z" fill="url(#bookPage)"/>
-      <text x="48" y="43" font-size="19" font-family="Georgia, serif" font-weight="700" fill="#fae3c6" transform="skewY(10)">CODE</text>
-    </g>
-  </g>
-
-  <ellipse cx="812" cy="260" rx="135" ry="38" fill="none" stroke="url(#goldStroke)" stroke-width="2.5" transform="rotate(-18 812 260)" opacity="0.85"/>
   <g transform="translate(812, 260)">
-    <circle cx="0" cy="0" r="78" fill="url(#glassOrb)" stroke="#ffdcb8" stroke-width="1.8"/>
-    <path d="M -52,-32 A 60,60 0 0,1 18,-56" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" opacity="0.65"/>
+    <ellipse cx="0" cy="0" rx="135" ry="38" fill="none" stroke="url(#gold)" stroke-width="2.2" transform="rotate(-18)"/>
+    <circle cx="0" cy="0" r="78" fill="url(#orb)" stroke="#ffdcb8" stroke-width="1.8"/>
     <text x="0" y="18" text-anchor="middle" font-family="monospace" font-size="52" font-weight="700" fill="#fff3e3">&lt;/&gt;</text>
   </g>
-  <path d="M 690,305 A 135,38 -18 0,0 928,235" fill="none" stroke="#ffdfb8" stroke-width="2.2"/>
 
-  <g transform="translate(75, 555)">
-    <path d="M 0,105 C -20,50 -10,20 0,0" fill="none" stroke="#a67c52" stroke-width="2.5"/>
-    <circle cx="0" cy="0" r="28" fill="url(#flowerPetal)"/>
-    <circle cx="0" cy="0" r="10" fill="#4a2614"/>
+  <g transform="translate(708, 398)">
+    <rect x="22" y="0" width="210" height="36" rx="6" fill="#2b170e" stroke="#d49363"/>
+    <text x="127" y="24" text-anchor="middle" font-size="18" font-family="Georgia, serif" font-weight="700" fill="#fae3c6">CODE</text>
+    <rect x="14" y="38" width="224" height="36" rx="6" fill="#22120b" stroke="#d49363"/>
+    <text x="126" y="62" text-anchor="middle" font-size="18" font-family="Georgia, serif" font-weight="700" fill="#fae3c6">DESIGN</text>
+    <rect x="6" y="76" width="238" height="36" rx="6" fill="#1a0e08" stroke="#d49363"/>
+    <text x="125" y="100" text-anchor="middle" font-size="18" font-family="Georgia, serif" font-weight="700" fill="#fae3c6">DREAM</text>
   </g>
 
   <g transform="translate(500, 535)">
-    <text x="0" y="0" text-anchor="middle" font-size="25" font-family="Georgia, serif" font-weight="700" fill="url(#goldText)" letter-spacing="4">LEARN &#8226; CREATE &#8226; GROW</text>
+    <text x="0" y="0" text-anchor="middle" font-size="25" font-family="Georgia, serif" font-weight="700" fill="url(#gold)" letter-spacing="4">LEARN &#8226; CREATE &#8226; GROW</text>
     <text x="0" y="34" text-anchor="middle" font-size="15" font-family="Arial, sans-serif" font-weight="600" fill="#d4a373" letter-spacing="5">CODE &#8226; DESIGN &#8226; INNOVATION</text>
   </g>
 </svg>
