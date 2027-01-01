@@ -1,315 +1,96 @@
-<svg xmlns="http://www.w3.org/2000/svg"
-     width="1200" height="760"
-     viewBox="0 0 1200 760">
-
-<defs>
-
-  <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#050304"/>
-    <stop offset="50%" stop-color="#1D1010"/>
-    <stop offset="100%" stop-color="#050304"/>
-  </linearGradient>
-
-  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
-    <stop offset="0%" stop-color="#8C5140"/>
-    <stop offset="45%" stop-color="#FFD4B2"/>
-    <stop offset="100%" stop-color="#A76550"/>
-  </linearGradient>
-
-  <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#F9C7A5" stop-opacity=".35"/>
-    <stop offset="50%" stop-color="#7C493D" stop-opacity=".12"/>
-    <stop offset="100%" stop-color="#E7A17D" stop-opacity=".3"/>
-  </linearGradient>
-
-  <radialGradient id="orb">
-    <stop offset="0%" stop-color="#F9C9A9" stop-opacity=".35"/>
-    <stop offset="65%" stop-color="#A96D56" stop-opacity=".18"/>
-    <stop offset="100%" stop-color="#F5B995" stop-opacity=".65"/>
-  </radialGradient>
-
-  <filter id="glow">
-    <feGaussianBlur stdDeviation="5" result="blur"/>
-    <feMerge>
-      <feMergeNode in="blur"/>
-      <feMergeNode in="SourceGraphic"/>
-    </feMerge>
-  </filter>
-
-  <filter id="soft">
-    <feGaussianBlur stdDeviation="15"/>
-  </filter>
-
-</defs>
-
-<!-- BACKGROUND -->
-
-<rect width="1200" height="760" rx="35"
-      fill="url(#background)"/>
-
-<rect x="14" y="14" width="1172" height="732"
-      rx="30" fill="none"
-      stroke="url(#gold)" stroke-width="3"
-      filter="url(#glow)"/>
-
-<rect x="27" y="27" width="1146" height="706"
-      rx="25" fill="none"
-      stroke="#A66B56" stroke-opacity=".35"/>
-
-<!-- BACKGROUND LIGHT -->
-
-<ellipse cx="850" cy="370" rx="270" ry="260"
-         fill="#B36B50" opacity=".10"
-         filter="url(#soft)"/>
-
-<!-- TOP DECORATIVE LINE -->
-
-<path d="M65 165 Q300 55 600 135 Q900 55 1135 165"
-      fill="none" stroke="url(#gold)"
-      stroke-width="2" filter="url(#glow)"/>
-
-<!-- BUTTERFLY LEFT -->
-
-<g transform="translate(135 125)" fill="url(#gold)"
-   stroke="#FFD8BC" stroke-width="2"
-   filter="url(#glow)">
-
-  <path d="M0 0 C-65 -100 -105 -35 -45 25
-           C-20 45 -8 25 0 0Z"/>
-
-  <path d="M0 0 C60 -100 105 -35 45 25
-           C20 45 8 25 0 0Z"/>
-
-  <path d="M0 0 C-55 35 -55 90 -15 65
-           C-3 50 0 25 0 0Z"/>
-
-  <path d="M0 0 C55 35 55 90 15 65
-           C3 50 0 25 0 0Z"/>
-
-  <path d="M0 -8 L0 65" stroke="#FFE2CE"
-        stroke-width="4" fill="none"/>
-
-</g>
-
-<!-- BUTTERFLY RIGHT -->
-
-<g transform="translate(1050 125) scale(.85)"
-   fill="url(#gold)" stroke="#FFD8BC"
-   stroke-width="2" filter="url(#glow)">
-
-  <path d="M0 0 C-65 -100 -105 -35 -45 25
-           C-20 45 -8 25 0 0Z"/>
-
-  <path d="M0 0 C60 -100 105 -35 45 25
-           C20 45 8 25 0 0Z"/>
-
-  <path d="M0 0 C-55 35 -55 90 -15 65
-           C-3 50 0 25 0 0Z"/>
-
-  <path d="M0 0 C55 35 55 90 15 65
-           C3 50 0 25 0 0Z"/>
-
-  <path d="M0 -8 L0 65" stroke="#FFE2CE"
-        stroke-width="4" fill="none"/>
-
-</g>
-
-<!-- TITLE -->
-
-<text x="600" y="115"
-      text-anchor="middle"
-      font-family="cursive"
-      font-size="76"
-      font-style="italic"
-      fill="#F5C3A5"
-      filter="url(#glow)">
-  About Me
-</text>
-
-<text x="600" y="165"
-      text-anchor="middle"
-      font-family="Georgia"
-      font-size="20"
-      letter-spacing="7"
-      fill="#D9A88F">
-  ✦ GET TO KNOW ME ✦
-</text>
-
-<!-- NAME -->
-
-<text x="85" y="290"
-      font-family="Georgia"
-      font-size="43"
-      font-weight="bold"
-      fill="#FFF0E7">
-  Hello! I'm Sravani
-</text>
-
-<text x="85" y="345"
-      font-family="Georgia"
-      font-size="43"
-      font-weight="bold"
-      fill="#FFF0E7">
-  Dosapalli ♡
-</text>
-
-<path d="M90 370 H620"
-      stroke="url(#gold)"
-      stroke-width="2"
-      filter="url(#glow)"/>
-
-<!-- DESCRIPTION -->
-
-<text x="100" y="435"
-      font-family="Georgia"
-      font-size="27"
-      fill="#F2DCD0">
-  A Computer Science student and aspiring
-</text>
-
-<text x="100" y="478"
-      font-family="Georgia"
-      font-size="27"
-      fill="#F2DCD0">
-  Web Developer passionate about creating
-</text>
-
-<text x="100" y="521"
-      font-family="Georgia"
-      font-size="27"
-      fill="#F2DCD0">
-  beautiful digital experiences.
-</text>
-
-<!-- THREE FEATURES -->
-
-<g font-family="Georgia" font-size="19"
-   fill="#FFE0C9">
-
-  <rect x="75" y="575" width="310" height="65"
-        rx="22" fill="url(#glass)"
-        stroke="#C58A70" stroke-width="2"/>
-
-  <text x="230" y="615" text-anchor="middle">
-    ✧ Exploring Technologies
-  </text>
-
-  <rect x="400" y="575" width="310" height="65"
-        rx="22" fill="url(#glass)"
-        stroke="#C58A70" stroke-width="2"/>
-
-  <text x="555" y="615" text-anchor="middle">
-    ✧ Designing Interfaces
-  </text>
-
-</g>
-
-<!-- CODE ORB -->
-
-<circle cx="930" cy="365" r="130"
-        fill="#EBAF8C" opacity=".12"
-        filter="url(#soft)"/>
-
-<circle cx="930" cy="350" r="112"
-        fill="url(#orb)"
-        stroke="#FFD3B4"
-        stroke-width="4"
-        filter="url(#glow)"/>
-
-<circle cx="930" cy="350" r="98"
-        fill="none" stroke="#FFE1CD"
-        stroke-opacity=".55" stroke-width="2"/>
-
-<text x="930" y="370"
-      text-anchor="middle"
-      font-family="monospace"
-      font-size="65"
-      font-weight="bold"
-      fill="#FFD2B2"
-      filter="url(#glow)">
-  &lt;/&gt;
-</text>
-
-<!-- ORBIT -->
-
-<ellipse cx="930" cy="350" rx="190" ry="55"
-         transform="rotate(-18 930 350)"
-         fill="none" stroke="url(#gold)"
-         stroke-width="4" filter="url(#glow)"/>
-
-<!-- BOOKS -->
-
-<g filter="url(#glow)">
-
-  <rect x="770" y="480" width="315" height="58"
-        rx="9" fill="#492B25"
-        stroke="#E8B18F" stroke-width="2"/>
-
-  <rect x="785" y="540" width="315" height="58"
-        rx="9" fill="#684034"
-        stroke="#E8B18F" stroke-width="2"/>
-
-  <rect x="755" y="600" width="345" height="58"
-        rx="9" fill="#3C2521"
-        stroke="#E8B18F" stroke-width="2"/>
-
-  <text x="925" y="520"
-        text-anchor="middle"
-        font-family="Georgia"
-        font-size="30" fill="#FFD3B2">
-    CODE
-  </text>
-
-  <text x="940" y="580"
-        text-anchor="middle"
-        font-family="Georgia"
-        font-size="30" fill="#FFD3B2">
-    DESIGN
-  </text>
-
-  <text x="925" y="640"
-        text-anchor="middle"
-        font-family="Georgia"
-        font-size="30" fill="#FFD3B2">
-    DREAM
-  </text>
-
-</g>
-
-<!-- FLOWER DECORATION -->
-
-<g transform="translate(75 680)"
-   fill="#E8B18F" stroke="#FFD9BF"
-   stroke-width="2" filter="url(#glow)">
-
-  <ellipse cx="0" cy="-35" rx="18" ry="40"/>
-  <ellipse cx="35" cy="-5" rx="18" ry="40"
-           transform="rotate(70 35 -5)"/>
-  <ellipse cx="-35" cy="-5" rx="18" ry="40"
-           transform="rotate(-70 -35 -5)"/>
-  <ellipse cx="20" cy="30" rx="18" ry="40"
-           transform="rotate(140 20 30)"/>
-  <ellipse cx="-20" cy="30" rx="18" ry="40"
-           transform="rotate(-140 -20 30)"/>
-
-  <circle cx="0" cy="0" r="13" fill="#FFD9B5"/>
-
-</g>
-
-<!-- BOTTOM MESSAGE -->
-
-<path d="M180 690 Q600 750 1020 690"
-      fill="none" stroke="url(#gold)"
-      stroke-width="2" filter="url(#glow)"/>
-
-<text x="600" y="710"
-      text-anchor="middle"
-      font-family="Georgia"
-      font-size="27"
-      font-style="italic"
-      letter-spacing="5"
-      fill="#F4C4A5">
-  ✧ LEARN • CREATE • GROW ✧
-</text>
-
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 660" width="100%" height="100%">
+  <defs>
+    <!-- Fonts -->
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&amp;family=Dancing+Script:wght@700&amp;family=Inter:wght@400;500;600&amp;family=Playfair+Display:ital,wght@0,500;0,700;1,400&amp;display=swap');
+      .title-script { font-family: 'Dancing Script', 'Brush Script MT', cursive; font-weight: 700; fill: url(#goldText); letter-spacing: 2px; }
+      .heading-serif { font-family: 'Playfair Display', 'Georgia', serif; font-weight: 700; fill: #fdf2e3; }
+      .body-serif { font-family: 'Playfair Display', 'Georgia', serif; font-size: 27px; fill: #f5e6d3; }
+      .body-highlight { font-family: 'Playfair Display', 'Georgia', serif; font-weight: 700; fill: #f7c58b; }
+      .pill-text { font-family: 'Inter', 'Segoe UI', sans-serif; font-size: 16px; font-weight: 500; fill: #fcead2; }
+      .footer-main { font-family: 'Cormorant Garamond', 'Georgia', serif; font-size: 26px; font-weight: 700; fill: url(#goldText); letter-spacing: 4px; }
+      .footer-sub { font-family: 'Inter', 'Segoe UI', sans-serif; font-size: 15px; font-weight: 500; fill: #d4a373; letter-spacing: 5px; }
+      .book-text { font-family: 'Playfair Display', 'Georgia', serif; font-size: 19px; font-weight: 600; fill: #fae3c6; letter-spacing: 1px; }
+    </style>
+
+    <!-- Background & Ambient Glows -->
+    <radialGradient id="bgGrad" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#22130c"/>
+      <stop offset="50%" stop-color="#110905"/>
+      <stop offset="100%" stop-color="#050302"/>
+    </radialGradient>
+
+    <radialGradient id="cornerGlowTL" cx="15%" cy="25%" r="35%">
+      <stop offset="0%" stop-color="#ffb076" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#ffb076" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="orbGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffe8cc" stop-opacity="0.55"/>
+      <stop offset="45%" stop-color="#c97b42" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Gold & Peach Gradients -->
+    <linearGradient id="goldStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffd5b0"/>
+      <stop offset="30%" stop-color="#d49363"/>
+      <stop offset="70%" stop-color="#8c5432"/>
+      <stop offset="100%" stop-color="#ffcca3"/>
+    </linearGradient>
+
+    <linearGradient id="goldText" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffe5c4"/>
+      <stop offset="50%" stop-color="#f2b880"/>
+      <stop offset="100%" stop-color="#ffe5c4"/>
+    </linearGradient>
+
+    <radialGradient id="glassOrb" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#fff4e6" stop-opacity="0.7"/>
+      <stop offset="25%" stop-color="#e39f6b" stop-opacity="0.45"/>
+      <stop offset="70%" stop-color="#5e321a" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#ffcca3" stop-opacity="0.8"/>
+    </radialGradient>
+
+    <linearGradient id="bookPage" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a67c52"/>
+      <stop offset="50%" stop-color="#f2d5b3"/>
+      <stop offset="100%" stop-color="#c99e73"/>
+    </linearGradient>
+
+    <linearGradient id="flowerPetal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff5eb"/>
+      <stop offset="60%" stop-color="#f7c8a1"/>
+      <stop offset="100%" stop-color="#c47d54"/>
+    </linearGradient>
+
+    <!-- Glow Filter -->
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="10" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <!-- Star Symbol -->
+    <path id="sparkle" d="M 0,-12 Q 1.5,-1.5 12,0 Q 1.5,1.5 0,12 Q -1.5,1.5 -12,0 Q -1.5,-1.5 0,-12 Z" fill="#ffe8cc"/>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1000" height="660" rx="20" fill="url(#bgGrad)"/>
+  <rect width="1000" height="660" rx="20" fill="url(#cornerGlowTL)"/>
+
+  <!-- Main Ambient Light behind Orb -->
+  <circle cx="805" cy="275" r="160" fill="url(#orbGlow)"/>
+
+  <!-- Decorative Outer Glowing Frame -->
+  <path d="M 20,210 C 20,165 55,155 110,155 L 740,155 C 880,155 980,155 980,220 L 980,530 C 980,595 920,610 850,610 C 700,610 420,570 250,595 C 120,615 20,600 20,52
+  
