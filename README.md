@@ -10,10 +10,6 @@
 </p>
 
 
-<a href="#featured-projects">
-<img src="https://img.shields.io/badge/✦_EXPLORE_MY_WORK-49352F?style=for-the-badge&labelColor=211A18&color=C69B78"/>
-</a>
-
 </td>
 
 </td>
