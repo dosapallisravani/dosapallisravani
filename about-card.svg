@@ -1,23 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560">
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1000" height="520" viewBox="0 0 1000 520">
 
 <defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#080708"/>
-    <stop offset="50%" stop-color="#211514"/>
-    <stop offset="100%" stop-color="#080708"/>
+  <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#090909"/>
+    <stop offset="50%" stop-color="#211718"/>
+    <stop offset="100%" stop-color="#0B090A"/>
   </linearGradient>
 
-  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
-    <stop offset="0%" stop-color="#A66C50"/>
-    <stop offset="50%" stop-color="#FFE0BB"/>
-    <stop offset="100%" stop-color="#B8795B"/>
+  <linearGradient id="roseGold" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#8E594C"/>
+    <stop offset="45%" stop-color="#F7D2B7"/>
+    <stop offset="100%" stop-color="#A66C59"/>
   </linearGradient>
 
-  <radialGradient id="orb">
-    <stop offset="0%" stop-color="#FFE9D2"/>
-    <stop offset="65%" stop-color="#C58B65"/>
-    <stop offset="100%" stop-color="#42251E"/>
-  </radialGradient>
+  <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFFFFF" stop-opacity=".10"/>
+    <stop offset="100%" stop-color="#B77C68" stop-opacity=".025"/>
+  </linearGradient>
 
   <filter id="glow">
     <feGaussianBlur stdDeviation="5" result="blur"/>
@@ -26,156 +26,116 @@
       <feMergeNode in="SourceGraphic"/>
     </feMerge>
   </filter>
+
+  <filter id="shadow">
+    <feGaussianBlur stdDeviation="12"/>
+  </filter>
 </defs>
 
 <!-- Background -->
-<rect width="1000" height="560" rx="25" fill="url(#bg)"/>
+<rect width="1000" height="520" rx="28" fill="url(#background)"/>
 
-<!-- Outer frame -->
-<rect x="12" y="12" width="976" height="536" rx="25"
-fill="none" stroke="url(#gold)" stroke-width="2"/>
+<!-- Outer glass card -->
+<rect x="15" y="15" width="970" height="490" rx="25"
+      fill="url(#glass)"
+      stroke="url(#roseGold)" stroke-width="1.5"/>
 
-<!-- Decorative curves -->
-<path d="M30 110 Q500 15 970 110"
-fill="none" stroke="#C58A68" stroke-width="2"/>
+<rect x="25" y="25" width="950" height="470" rx="20"
+      fill="none" stroke="#D5A18B"
+      stroke-opacity=".18"/>
 
-<path d="M30 455 Q500 540 970 455"
-fill="none" stroke="#C58A68" stroke-width="2"/>
+<!-- Decorative glow -->
+<ellipse cx="500" cy="260" rx="380" ry="190"
+         fill="#B77D68" opacity=".07" filter="url(#shadow)"/>
+
+<!-- Decorative orbit lines -->
+<path d="M65 135 C250 20 750 20 935 135"
+      fill="none" stroke="url(#roseGold)"
+      stroke-width="1.5" opacity=".7"/>
+
+<path d="M65 390 C250 500 750 500 935 390"
+      fill="none" stroke="url(#roseGold)"
+      stroke-width="1.5" opacity=".7"/>
 
 <!-- Sparkles -->
-<g fill="#FFD4A8" filter="url(#glow)">
-  <circle cx="75" cy="80" r="3"/>
-  <circle cx="920" cy="90" r="3"/>
-  <circle cx="120" cy="440" r="3"/>
-  <circle cx="880" cy="450" r="3"/>
-  <circle cx="500" cy="45" r="3"/>
-  <circle cx="500" cy="510" r="3"/>
+<g fill="#F8D9C4" filter="url(#glow)">
+  <path d="M100 100 L105 115 L120 120 L105 125 L100 140 L95 125 L80 120 L95 115Z"/>
+  <path d="M900 100 L905 115 L920 120 L905 125 L900 140 L895 125 L880 120 L895 115Z"/>
+  <path d="M135 385 L139 395 L149 399 L139 403 L135 413 L131 403 L121 399 L131 395Z"/>
+  <path d="M865 385 L869 395 L879 399 L869 403 L865 413 L861 403 L851 399 L861 395Z"/>
+  <circle cx="250" cy="75" r="2"/>
+  <circle cx="750" cy="75" r="2"/>
+  <circle cx="210" cy="445" r="2"/>
+  <circle cx="790" cy="445" r="2"/>
 </g>
 
-<g fill="#F5C6A0">
-  <path d="M130 65 l5 12 12 5 -12 5 -5 12 -5 -12 -12 -5 12 -5z"/>
-  <path d="M870 65 l5 12 12 5 -12 5 -5 12 -5 -12 -12 -5 12 -5z"/>
-</g>
+<!-- Small top label -->
+<text x="500" y="75" text-anchor="middle"
+      font-family="Arial" font-size="13"
+      letter-spacing="6" fill="#C99A83">
+  GET TO KNOW ME
+</text>
 
-<!-- Heading -->
-<text x="500" y="100"
-text-anchor="middle"
-font-family="Georgia,serif"
-font-size="48"
-font-style="italic"
-fill="#F2C5A8"
-letter-spacing="3">
-✦ ABOUT ME ✦
+<!-- Main heading -->
+<text x="500" y="135" text-anchor="middle"
+      font-family="Georgia,serif" font-size="43"
+      font-weight="bold" fill="url(#roseGold)"
+      letter-spacing="2">
+  About Me
 </text>
 
 <!-- Divider -->
-<path d="M100 130 H900"
-stroke="url(#gold)" stroke-width="1.5"/>
+<path d="M350 155 H650"
+      stroke="url(#roseGold)" stroke-width="1.5"/>
 
-<!-- Introduction -->
-<text x="75" y="205"
-font-family="Georgia,serif"
-font-size="34"
-font-weight="bold"
-fill="#FFF0E4">
-Hello! I'm Sravani Dosapalli ♡
+<text x="500" y="205" text-anchor="middle"
+      font-family="Arial,sans-serif" font-size="25"
+      font-weight="bold" fill="#FFF0E7">
+  Hello! I'm Sravani Dosapalli
+</text>
+
+<text x="500" y="245" text-anchor="middle"
+      font-family="Arial,sans-serif" font-size="17"
+      fill="#E6CFC3">
+  B.Tech Computer Science Student
+</text>
+
+<text x="500" y="278" text-anchor="middle"
+      font-family="Arial,sans-serif" font-size="17"
+      fill="#E6CFC3">
+  Aspiring Web Developer
 </text>
 
 <!-- Description -->
-<text x="75" y="275"
-font-family="Arial,sans-serif"
-font-size="21"
-fill="#EAD8CC">
-A Computer Science student and aspiring
+<text x="500" y="330" text-anchor="middle"
+      font-family="Arial,sans-serif" font-size="17"
+      fill="#D8BDB1">
+  Passionate about creating beautiful and
 </text>
 
-<text x="75" y="310"
-font-family="Arial,sans-serif"
-font-size="21"
-fill="#EAD8CC">
-Web Developer passionate about creating
+<text x="500" y="358" text-anchor="middle"
+      font-family="Arial,sans-serif" font-size="17"
+      fill="#D8BDB1">
+  user-friendly digital experiences.
 </text>
 
-<text x="75" y="345"
-font-family="Arial,sans-serif"
-font-size="21"
-fill="#EAD8CC">
-beautiful and meaningful digital experiences.
+<!-- Bottom divider -->
+<path d="M250 395 H750"
+      stroke="url(#roseGold)" stroke-width="1.2"
+      opacity=".8"/>
+
+<!-- Tagline -->
+<text x="500" y="435" text-anchor="middle"
+      font-family="Georgia,serif" font-size="21"
+      font-style="italic" fill="#F2C5AC"
+      letter-spacing="2">
+  ✧ Learn  •  Create  •  Innovate  •  Grow ✧
 </text>
 
-<!-- Coding Orb -->
-<circle cx="815" cy="275" r="92"
-fill="url(#orb)" opacity="0.9"
-stroke="#F2C5A8" stroke-width="3"
-filter="url(#glow)"/>
-
-<ellipse cx="815" cy="275" rx="135" ry="35"
-fill="none" stroke="#E9AE83"
-stroke-width="3"
-transform="rotate(-20 815 275)"/>
-
-<text x="815" y="290"
-text-anchor="middle"
-font-family="Arial,sans-serif"
-font-size="45"
-font-weight="bold"
-fill="#FFF0DC">
-&lt;/&gt;
-</text>
-
-<!-- Books -->
-<rect x="690" y="380" width="250" height="38"
-rx="8" fill="#38221D" stroke="#D6A17D" stroke-width="2"/>
-
-<rect x="705" y="420" width="235" height="38"
-rx="8" fill="#503026" stroke="#D6A17D" stroke-width="2"/>
-
-<text x="815" y="406"
-text-anchor="middle"
-font-family="Georgia,serif"
-font-size="20" fill="#F8D2B3">
-CODE
-</text>
-
-<text x="815" y="446"
-text-anchor="middle"
-font-family="Georgia,serif"
-font-size="20" fill="#F8D2B3">
-DESIGN
-</text>
-
-<!-- Feature boxes -->
-<g fill="#1D1413" stroke="#C58A68" stroke-width="1.5">
-
-<rect x="55" y="390" width="265" height="55" rx="15"/>
-<rect x="340" y="390" width="265" height="55" rx="15"/>
-
-</g>
-
-<g fill="#F4C7A6" font-family="Arial,sans-serif" font-size="17">
-
-<text x="187" y="424" text-anchor="middle">
-✦ Exploring Technologies
-</text>
-
-<text x="472" y="424" text-anchor="middle">
-✦ Designing Interfaces
-</text>
-
-</g>
-
-<!-- Bottom motto -->
-<path d="M100 485 H900"
-stroke="url(#gold)" stroke-width="1.5"/>
-
-<text x="500" y="525"
-text-anchor="middle"
-font-family="Georgia,serif"
-font-size="24"
-font-style="italic"
-fill="#F2C5A8"
-letter-spacing="3">
-✧ LEARN • CREATE • GROW ✧
+<text x="500" y="470" text-anchor="middle"
+      font-family="Arial,sans-serif" font-size="12"
+      letter-spacing="5" fill="#B88B79">
+  DREAM  •  DESIGN  •  DEVELOP
 </text>
 
 </svg>
