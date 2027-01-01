@@ -1,160 +1,17 @@
-   <div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1B1716,50:49352F,100:C69B78&height=180&section=header&text=Sravani%20Dosapalli&fontSize=42&fontColor=F8E8D8&fontAlignY=40&animation=fadeIn&desc=WEB%20DEVELOPER%20%7C%20CODE%20%7C%20CREATE%20%7C%20INNOVATE&descAlignY=65&descSize=14"/>
-
-</div>
-<br>
-
 <p align="center">
-  <img src="./about-card.png" alt="About Me - Sravani Dosapalli" width="100%" />
-</p>
-
-
-</td>
-
-</td>
-</tr>
-</table>
-<br>
-
-
-<p align="center">
-  <img src="./skills-rose-gold.png" width="100%" alt="Rose Gold 3D Tech Stack"/>
-</p>
-
-<br>
-
-
-
-
-
-
-
-<h2 align="center">✦ FEATURED PROJECTS ✦</h2>
-
-<p align="center">
-  <i>A collection of ideas transformed into digital experiences.</i>
-</p>
-
-<table align="center">
-<tr>
-<td width="50%" align="center">
-
-<h3>🎵 EVENTORA</h3>
-
-<img src="https://img.shields.io/badge/3D_CONCERT_EXPERIENCE-49352F?style=for-the-badge&logoColor=white"/>
-
-<p>
-An interactive concert booking experience
-with event discovery and ticket booking.
-</p>
-
-<a href="https://github.com/dosapallisravani/OIBSIP">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-C69B78?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
-
-<td width="50%" align="center">
-
-<h3>🌐 WEB DEVELOPMENT</h3>
-
-<img src="https://img.shields.io/badge/FRONTEND_PROJECTS-49352F?style=for-the-badge"/>
-
-<p>
-Creative web interfaces and responsive
-design projects developed during internships.
-</p>
-
-<a href="https://github.com/dosapallisravani/CONFINZY-INTERNSHIP">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-C69B78?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" align="center">
-
-<h3>✨ OASIS INFOBYTE</h3>
-
-<img src="https://img.shields.io/badge/WEB_DEVELOPMENT-49352F?style=for-the-badge"/>
-
-<p>
-Landing pages, portfolio website and
-JavaScript-based web applications.
-</p>
-
-<a href="https://github.com/dosapallisravani/OIBSIP">
-<img src="https://img.shields.io/badge/VIEW_REPOSITORY-C69B78?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
-
-<td width="50%" align="center">
-
-<h3>🚀 SYSSLAN TECHNOLOGIES</h3>
-
-<img src="https://img.shields.io/badge/FRONTEND_DEVELOPMENT-49352F?style=for-the-badge"/>
-
-<p>
-Frontend development practice and
-responsive web design.
-</p>
-
-<a href="https://github.com/dosapallisravani/Sysslanintership">
-<img src="https://img.shields.io/badge/VIEW_REPOSITORY-C69B78?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
-</tr>
-</table>
-
-<br>
-<br>
-
-<br>
-
-<h2 align="center">✦ LET'S CONNECT ✦</h2>
-
-<p align="center">
-  <i>Have an idea? Let's create something meaningful together.</i>
+  <a href="https://dosapallisravani.github.io/">
+    <img src="./about-card.png" alt="Sravani Dosapalli - Web Developer" width="100%" />
+  </a>
 </p>
 
 <p align="center">
-
-<a href="https://www.linkedin.com/in/sravani-dosapalli-619969385/">
-<img src="https://img.shields.io/badge/LinkedIn-49352F?style=for-the-badge&logo=linkedin&logoColor=E8C6A8"/>
-</a>
-
-<a href="mailto:sravanidosapalli@gmail.com">
-<img src="https://img.shields.io/badge/Email-49352F?style=for-the-badge&logo=gmail&logoColor=E8C6A8"/>
-</a>
-
-<a href="https://dosapallisravani.github.io/">
-<img src="https://img.shields.io/badge/Portfolio-49352F?style=for-the-badge&logo=googlechrome&logoColor=E8C6A8"/>
-</a>
-
-<a href="https://github.com/dosapallisravani">
-<img src="https://img.shields.io/badge/GitHub-49352F?style=for-the-badge&logo=github&logoColor=E8C6A8"/>
-</a>
-
+  <a href="https://dosapallisravani.github.io/"><strong>Live Showcase</strong></a> •
+  <a href="https://github.com/dosapallisravani?tab=repositories"><strong>Repositories</strong></a> •
+  <a href="mailto:sravanidosapalli@gmail.com"><strong>Email</strong></a>
 </p>
 
-<br>
-<br>
+---
 
-<div align="center">
-
-
-<h2>✧ Thank You for Visiting ✧</h2>
-
-<p>
-  <i>Dream • Design • Develop • Discover</i>
-</p>
-
-<h3>Sravani Dosapalli ♡</h3>
-
-<sub>Building ideas into digital experiences.</sub>
-
-</div>
+| Skills | Journey |
+| :--- | :--- |
+| `C` `C++` `Java` `HTML5` `CSS3` `JavaScript` `SQL` `Git` | **B.Tech CSE** • **Internships:** Oasis, Cognifyz • **Projects:** 3D Web Apps, Eventora |
