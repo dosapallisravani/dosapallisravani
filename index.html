@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sravani Dosapalli — GitHub Profile Showcase</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Dancing+Script:wght@700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #070403;
+      --card: rgba(18, 11, 8, 0.88);
+      --gold: #f3c38f;
+      --gold-soft: #cfa072;
+      --text: #f7ece0;
+      --muted: #b8a391;
+      --border: rgba(243, 195, 143, 0.28);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      min-height: 100vh;
+      background:
+        radial-gradient(circle at 12% 14%, rgba(235, 165, 108, 0.16), transparent 36%),
+        radial-gradient(circle at 88% 12%, rgba(235, 165, 108, 0.14), transparent 34%),
+        radial-gradient(circle at 50% 85%, rgba(160, 96, 48, 0.12), transparent 45%),
+        var(--bg);
+      color: var(--text);
+      font-family: 'Inter', system-ui, sans-serif;
+      padding: 18px;
+    }
+
+    .shell {
+      max-width: 1280px;
+      margin: 0 auto;
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      background: rgba(10, 6, 4, 0.92);
+      box-shadow: 0 0 60px rgba(212, 147, 99, 0.12);
+      overflow: hidden;
+    }
+
+    /* Top bar */
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 20px;
+      border-bottom: 1px solid rgba(243, 195, 143, 0.16);
+      font-size: 13px;
+      color: var(--muted);
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .topbar-links { display: flex; gap: 16px; flex-wrap: wrap; }
+    .topbar-links a { color: var(--text); text-decoration: none; opacity: 0.85; }
+    .topbar-links a:hover { color: var(--gold); }
+
+    /* Hero banner */
+    .hero {
+      position: relative;
+      padding: 34px 28px 28px;
+      display: grid;
+      grid-template-columns: 160px 1fr 220px;
+      align-items: center;
+      gap: 24px;
+      border-bottom: 1px solid rgba(243, 195, 143, 0.16);
+      background: radial-gradient(circle at 50% 30%, rgba(243, 195, 143, 0.14), transparent 65%);
+    }
+    .avatar-ring {
+      width: 148px;
+      height: 148px;
+      border-radius: 50%;
+      padding: 4px;
+      background: linear-gradient(135deg, #ffe5c4, #b87746, #ffe5c4);
+      box-shadow: 0 0 28px rgba(243, 195, 143, 0.35);
+    }
+    .avatar-ring img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 50%;
+      display: block;
+      background: #1a100b;
+    }
+    .hero-center { text-align: center; }
+    .hero-name {
+      font-family: 'Dancing Script', cursive;
+      font-size: clamp(44px, 6vw, 72px);
+      color: var(--gold);
+      line-height: 1.05;
+      text-shadow: 0 0 22px rgba(243, 195, 143, 0.25);
+    }
+    .hero-role {
+      margin-top: 6px;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 22px;
+      letter-spacing: 2px;
+      color: var(--text);
+    }
+    .hero-tags {
+      margin-top: 8px;
+      font-size: 13px;
+      letter-spacing: 3px;
+      color: var(--gold-soft);
+      text-transform: uppercase;
+    }
+    .hero-art {
+      text-align: right;
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      color: var(--gold);
+      font-size: 20px;
+      opacity: 0.9;
+    }
+
+    /* Main grid */
+    .layout {
+      display: grid;
+      grid-template-columns: 270px 1fr 275px;
+      gap: 18px;
+      padding: 20px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px;
+    }
+
+    .sidebar-stack { display: flex; flex-direction: column; gap: 16px; }
+    .sidebar h2 { font-size: 22px; font-weight: 700; }
+    .handle { color: var(--muted); font-size: 14px; margin-bottom: 12px; }
+    .bio-line { font-size: 13.5px; line-height: 1.5; color: var(--text); margin-bottom: 14px; }
+    .btn-edit {
+      width: 100%;
+      padding: 8px 12px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: rgba(255, 232, 204, 0.05);
+      color: var(--text);
+      font-size: 13px;
+      cursor: pointer;
+      margin-bottom: 14px;
+    }
+    .meta { font-size: 13px; color: var(--muted); display: grid; gap: 8px; }
+    .meta a { color: var(--gold); text-decoration: none; }
+    .script-note {
+      font-family: 'Dancing Script', cursive;
+      font-size: 30px;
+      color: var(--gold);
+      text-align: center;
+      padding: 12px 6px;
+    }
+
+    /* Center column */
+    .center-stack { display: flex; flex-direction: column; gap: 16px; }
+    .tabs {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      border-bottom: 1px solid rgba(243, 195, 143, 0.16);
+      padding-bottom: 10px;
+    }
+    .tab {
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 13px;
+      border: 1px solid transparent;
+      color: var(--muted);
+    }
+    .tab.active {
+      color: var(--text);
+      border-color: var(--border);
+      background: rgba(243, 195, 143, 0.1);
+    }
+
+    .about-box {
+      display: grid;
+      grid-template-columns: 1.25fr 0.9fr;
+      gap: 16px;
+      align-items: center;
+      background: linear-gradient(135deg, rgba(46, 26, 16, 0.65), rgba(14, 9, 6, 0.9));
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+    }
+    .about-box h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 32px;
+      color: var(--gold);
+      margin: 6px 0 8px;
+    }
+    .about-box p { font-size: 14px; line-height: 1.55; color: var(--text); margin-bottom: 14px; }
+    .cta {
+      display: inline-block;
+      padding: 9px 16px;
+      border-radius: 999px;
+      border: 1px solid var(--gold);
+      color: var(--gold);
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .orb-panel {
+      text-align: center;
+      padding: 14px;
+      border-radius: 12px;
+      background: radial-gradient(circle at 50% 35%, rgba(255, 224, 186, 0.25), transparent 70%);
+    }
+    .orb {
+      width: 96px;
+      height: 96px;
+      margin: 0 auto 10px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      font-family: monospace;
+      font-size: 28px;
+      font-weight: 700;
+      color: #fff5e8;
+      background: radial-gradient(circle at 30% 25%, rgba(255,255,255,0.55), rgba(212,147,99,0.35) 55%, rgba(65,33,16,0.9));
+      box-shadow: 0 0 26px rgba(243, 195, 143, 0.35);
+    }
+    .book-stack { display: grid; gap: 6px; max-width: 170px; margin: 0 auto; }
+    .book {
+      padding: 6px 10px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 1px;
+      background: #24140c;
+      border: 1px solid var(--border);
+      color: var(--gold);
+    }
+
+    .section-title { font-size: 15px; font-weight: 600; color: var(--gold); margin-bottom: 12px; }
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(78px, 1fr));
+      gap: 10px;
+    }
+    .skill {
+      text-align: center;
+      padding: 10px 6px;
+      border-radius: 10px;
+      background: rgba(255, 232, 204, 0.04);
+      border: 1px solid rgba(243, 195, 143, 0.16);
+      font-size: 12px;
+    }
+    .skill strong { display: block; font-size: 15px; color: var(--gold); margin-bottom: 4px; }
+
+    .journey-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+      gap: 10px;
+    }
+    .journey-item {
+      padding: 12px;
+      border-radius: 10px;
+      background: rgba(255, 232, 204, 0.03);
+      border: 1px solid rgba(243, 195, 143, 0.16);
+      font-size: 12.5px;
+    }
+    .journey-item strong { display: block; color: var(--gold); margin-bottom: 4px; }
+
+    /* Right column */
+    .right-stack { display: flex; flex-direction: column; gap: 16px; }
+    .donut-wrap { display: flex; align-items: center; gap: 14px; }
+    .donut {
+      width: 96px;
+      height: 96px;
+      border-radius: 50%;
+      background: conic-gradient(#f3c38f 0% 45.2%, #c97b42 45.2% 77.3%, #6e4226 77.3% 100%);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+    .donut::after {
+      content: "";
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      background: #120b08;
+    }
+    .legend { font-size: 12.5px; display: grid; gap: 6px; }
+    .project-thumb {
+      height: 96px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, #3c1d28, #1a1026 55%, #6e3b1e);
+      border: 1px solid var(--border);
+      display: grid;
+      place-items: center;
+      font-weight: 700;
+      letter-spacing: 2px;
+      margin-bottom: 10px;
+    }
+
+    @media (max-width: 1024px) {
+      .hero, .layout { grid-template-columns: 1fr; }
+      .hero-art { text-align: center; }
+      .about-box { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <strong>dosapallisravani</strong>
+      <nav class="topbar-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#journey">Journey</a>
+        <a href="#projects">Projects</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="avatar-ring">
+        <!-- Replace ./avatar.png with your circular portrait image -->
+        <img src="./avatar.png" alt="Sravani Dosapalli" onerror="this.style.display='none'" />
+      </div>
+      <div class="hero-center">
+        <div class="hero-name">Sravani Dosapalli ♡</div>
+        <div class="hero-role">Web Developer</div>
+        <div class="hero-tags">Code • Create • Innovate • Grow</div>
+      </div>
+      <div class="hero-art">Dream Big ✨</div>
+    </section>
+
+    <main class="layout">
+      <aside class="sidebar-stack">
+        <section class="card sidebar">
+          <h2>Sravani Dosapalli ♡</h2>
+          <div class="handle">dosapallisravani</div>
+          <p class="bio-line">B.Tech CSE | Aspiring Web Developer | Dream Big ♡</p>
+          <a class="btn-edit" href="https://github.com/dosapallisravani" target="_blank" rel="noreferrer" style="display:block;text-align:center;text-decoration:none;">View GitHub Profile</a>
+          <div class="meta">
+            <span>📍 India</span>
+            <a href="https://dosapallisravani.github.io/" target="_blank" rel="noreferrer">🔗 dosapallisravani.github.io</a>
+            <a href="mailto:sravanidosapalli@gmail.com">✉️ sravanidosapalli@gmail.com</a>
+          </div>
+        </section>
+        <section class="card script-note">Keep Coding... ♡</section>
+      </aside>
+
+      <section class="center-stack">
+        <div class="card">
+          <div class="tabs">
+            <span class="tab active">Overview</span>
+            <span class="tab">Repositories (13)</span>
+            <span class="tab">Projects</span>
+            <span class="tab">Packages</span>
+          </div>
+
+          <div id="about" class="about-box" style="margin-top:14px;">
+            <div>
+              <small style="color:var(--gold-soft);">Welcome to my GitHub Profile! 🚀</small>
+              <h3>About Me ✨</h3>
+              <p>A creative developer exploring the endless possibilities of web development, design, and technology.</p>
+              <a class="cta" href="#projects">★ Explore My Work →</a>
+            </div>
+            <div class="orb-panel">
+              <div class="orb">&lt;/&gt;</div>
+              <div class="book-stack">
+                <div class="book">CODE</div>
+                <div class="book">DESIGN</div>
+                <div class="book">DREAM</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <section id="skills" class="card">
+          <div class="section-title">★ Skills</div>
+          <div class="skills-grid">
+            <div class="skill"><strong>C</strong>C</div>
+            <div class="skill"><strong>C++</strong>C++</div>
+            <div class="skill"><strong>☕</strong>Java</div>
+            <div class="skill"><strong>5</strong>HTML5</div>
+            <div class="skill"><strong>3</strong>CSS3</div>
+            <div class="skill"><strong>JS</strong>JavaScript</div>
+            <div class="skill"><strong>DB</strong>SQL</div>
+            <div class="skill"><strong>Git</strong>Git</div>
+          </div>
+        </section>
+
+        <section id="journey" class="card">
+          <div class="section-title">✦ My Journey</div>
+          <div class="journey-grid">
+            <div class="journey-item"><strong>B.Tech CSE</strong>Computer Science</div>
+            <div class="journey-item"><strong>Internships</strong>Oasis, Cognifyz</div>
+            <div class="journey-item"><strong>Projects</strong>3D Web Apps, Eventora</div>
+            <div class="journey-item"><strong>Dream Goal</strong>Build &amp; Ship</div>
+          </div>
+        </section>
+      </section>
+
+      <aside class="right-stack">
+        <section class="card">
+          <div class="section-title">📊 Top Languages</div>
+          <div class="donut-wrap">
+            <div class="donut"></div>
+            <div class="legend">
+              <span>● JavaScript 45.2%</span>
+              <span>● HTML 32.1%</span>
+              <span>● CSS 22.7%</span>
+            </div>
+          </div>
+        </section>
+
+        <section id="projects" class="card">
+          <div class="section-title">★ Featured Projects</div>
+          <div class="project-thumb">EVENTORA</div>
+          <div style="font-weight:600;font-size:14px;">EVENTORA</div>
+          <div style="font-size:12.5px;color:var(--muted);">3D Concert Experience</div>
+        </section>
+
+        <section class="card script-note">Let’s Build<br/>Something Amazing ♡</section>
+      </aside>
+    </main>
+  </div>
+</body>
+</html>
