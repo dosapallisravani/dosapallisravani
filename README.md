@@ -5,27 +5,10 @@
 </div>
 <br>
 
-<table>
-<tr>
-<td width="58%" valign="middle">
-
-<h2>✦ ABOUT ME ✦</h2>
-
-<p>
-Hello! I'm <b>Sravani Dosapalli</b> 👋
+<p align="center">
+  <img src="./about-card.png" alt="About Me - Sravani Dosapalli" width="100%" />
 </p>
 
-<p>
-A passionate Computer Science student and aspiring Web Developer who loves transforming creative ideas into beautiful, functional digital experiences.
-</p>
-
-<p>
-I enjoy exploring web technologies, designing user-friendly interfaces and building creative projects that bring ideas to life.
-</p>
-
-<p>
-✨ Always Learning &nbsp; • &nbsp; Creating &nbsp; • &nbsp; Growing
-</p>
 
 <a href="#featured-projects">
 <img src="https://img.shields.io/badge/✦_EXPLORE_MY_WORK-49352F?style=for-the-badge&labelColor=211A18&color=C69B78"/>
